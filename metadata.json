@@ -1,0 +1,5 @@
+{
+  "name": "HFCC Service Portal",
+  "description": "The official portal for hfcc.com.tw, operated by 孵大學. This portal provides navigation to our services, including the UniHub course platform and various Gemini AI applications.",
+  "requestFramePermissions": []
+}
